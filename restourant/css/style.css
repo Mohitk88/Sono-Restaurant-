@@ -1,0 +1,191 @@
+
+
+*{
+    padding: 0%;
+    margin: 0%;
+}
+
+
+body{
+    color: white;
+    background-color: black;
+   overflow-x: hidden;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+#slider{
+    opacity: 0.1;
+    margin-top: -100px;
+}
+.navbar{
+  background: transparent;
+  
+    z-index: 999;
+    margin-top: 80px;
+      top: 0px;
+  
+}
+.navbar-nav li{
+    color: white !important;
+}
+.navbar:hover{
+    color: #AC8E57 !important;
+}
+.navbar-logo{
+    max-width:100px;
+    max-height:130px;
+    margin-top:-40px;
+}
+.list_undefine ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-around;
+    
+}
+.list_undefine ul li a:hover{
+    color: #AC8E57 !important;
+   
+}
+
+
+/* slider swiper  */
+
+
+
+
+.read_h:hover{
+    text-decoration: underline!important;
+    color: white;
+}
+.award_bg_img{
+    background-image:url(../images/award_back.jpg);
+
+}
+
+/* Award  slider  Start*/
+  swiper-container {
+      width: 100%;
+      height: 100%;
+    }
+
+    swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    swiper-slide img {
+      display: block;
+     
+      object-fit: cover;
+    }
+/* Award  slider  End*/
+
+.text_col:hover{
+    color: #AC8E57 !important;
+}
+.food-gallery{
+    gap: 0;
+    overflow: hidden ;
+}
+
+.food-img{
+    flex: 0 0 auto;
+    width: 16.66%;   
+}
+
+.food-img img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+.food-img{
+    overflow: hidden;
+}
+
+.food-img img{
+    transition: transform 0.5s ease;
+}
+
+.food-img img:hover{
+    transform: scale(1.1);
+}
+
+/* a_sono css start  */
+.a_sono{
+background-image: url('../images/Sono-A-la-Carte.jpg');
+background-repeat: no-repeat;
+background-size: 100%;
+margin-top: -270px;
+padding: 0px;
+
+
+}
+/* a_sono css End  */
+
+/* Banqute css start  */
+.banqute{
+background-image: url('../images/Sono-Banquets.jpg');
+background-repeat: no-repeat;
+background-size: 100%;
+margin-top: -370px;
+
+
+
+}
+/* Banqute css End  */
+
+/* Banqute css start  */
+.gluten{
+background-image: url('../images/Vegetarian.jpg');
+background-repeat: no-repeat;
+background-size: 100%;
+margin-top: -270px;
+padding: 0px;
+
+
+}
+/* Banqute css End  */
+.text_colo{
+border-bottom: 1px solid #AC8E57 !important;
+}
+.text_colo:hover{
+color: #AC8E57 !important;
+
+}
+
+#inputPassword5{
+    border: 0px; 
+    background: transparent;
+      border-bottom: 1.5px solid white;
+       border-radius: 0%;
+      color: white;
+}
+
+#inputPassword5:focus{
+ outline: none;
+    box-shadow: none;
+}
+.sub{
+    border: 0px;
+    background: transparent;
+    color: #AC8E57;
+}
+.sub:focus{
+     outline: none !important;
+    box-shadow: none !important;
+}
+.sub:hover{
+    text-decoration: none !important;
+}
+
+    
+.Beve {
+   background-image: url('../images/Sono-Beverages.jpg');
+background-repeat: no-repeat;
+background-size: 100%;
+margin-top: -270px;
+padding: 0px; 
+}
